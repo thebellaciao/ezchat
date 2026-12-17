@@ -1,0 +1,6 @@
+{
+  "name": "EZ Chat",
+  "description": "Compact end-to-end encrypted web messaging with @handle contacts, groups, link previews, and encrypted GitHub vault sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
